@@ -1,0 +1,98 @@
+[
+    {
+        "dataset": "vaccine",
+        "index": "1",
+        "func_name": "begin_ann_monitoring",
+        "pro": "449",
+        "neut": "1430",
+        "anti": "657"
+    },
+    {
+        "dataset": "vaccine",
+        "index": "2",
+        "func_name": "remove_invalid_values",
+        "pro": "449",
+        "neut": "1430",
+        "anti": "657"
+    },
+    {
+        "dataset": "vaccine",
+        "index": "3",
+        "func_name": "remove_og_tweets",
+        "pro": "449",
+        "neut": "1430",
+        "anti": "591"
+    },
+    {
+        "dataset": "vaccine",
+        "index": "4",
+        "func_name": "giant_component",
+        "pro": "449",
+        "neut": "1430",
+        "anti": "591"
+    },
+    {
+        "dataset": "ddlzan",
+        "index": "1",
+        "func_name": "begin_ann_monitoring",
+        "pro": "315",
+        "neut": "975",
+        "anti": "432"
+    },
+    {
+        "dataset": "ddlzan",
+        "index": "2",
+        "func_name": "remove_invalid_values",
+        "pro": "314",
+        "neut": "974",
+        "anti": "432"
+    },
+    {
+        "dataset": "ddlzan",
+        "index": "3",
+        "func_name": "remove_og_tweets",
+        "pro": "301",
+        "neut": "904",
+        "anti": "359"
+    },
+    {
+        "dataset": "ddlzan",
+        "index": "4",
+        "func_name": "giant_component",
+        "pro": "301",
+        "neut": "903",
+        "anti": "358"
+    },
+    {
+        "dataset": "immigraz",
+        "index": "1",
+        "func_name": "begin_ann_monitoring",
+        "pro": "198",
+        "neut": "717",
+        "anti": "359"
+    },
+    {
+        "dataset": "immigraz",
+        "index": "2",
+        "func_name": "remove_invalid_values",
+        "pro": "197",
+        "neut": "715",
+        "anti": "358"
+    },
+    {
+        "dataset": "immigraz",
+        "index": "3",
+        "func_name": "remove_og_tweets",
+        "pro": "163",
+        "neut": "608",
+        "anti": "263"
+    },
+    {
+        "dataset": "immigraz",
+        "index": "4",
+        "func_name": "giant_component",
+        "pro": "163",
+        "neut": "605",
+        "anti": "262"
+    }
+]

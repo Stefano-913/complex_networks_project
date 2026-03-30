@@ -1,0 +1,5 @@
+model arguments: Namespace(embedder='DMGI', dataset='vacc', metapaths='MAM,MDM', nb_epochs=10000, hid_units=64, lr=0.005, l2_coef=0.0001, drop_prob=0.02, reg_coef=0.001, sup_coef=0.1, sc=3.0, margin=0.1, gpu_num=0, patience=40, nheads=1, activation='relu', isSemi=False, isBias=False, isAttn=False)
+{'accuracy': {'metric': 0.48559670781893005, 'confidence': {'low': np.float64(0.42386831275720166), 'high': np.float64(0.5473251028806584)}}, 'f1_score': {'metric': 0.4211744174228496, 'confidence': {'low': np.float64(0.4852444792508681), 'high': np.float64(0.6129138774685512)}}, 'singular_f1_scores': {'metric': array([0.60633484, 0.09302326, 0.52513966]), 'confidence': [ConfidenceInterval(low=np.float64(0.0003508771929824561), high=np.float64(0.020562248995983936)), ConfidenceInterval(low=np.float64(0.3059322033898305), high=np.float64(0.5764705882352941)), ConfidenceInterval(low=np.float64(0.5381880024737168), high=np.float64(0.7843000557724484))]}, 'matthews': {'metric': 0.2340575810002461, 'confidence': {'low': np.float64(0.14493521011014357), 'high': np.float64(0.3203556332130662)}}}
+[[67  3 18]
+ [37  4 34]
+ [29  4 47]]

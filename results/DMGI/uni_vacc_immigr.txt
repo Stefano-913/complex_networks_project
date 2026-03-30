@@ -1,0 +1,7 @@
+model arguments: Namespace(embedder='DMGI', dataset='uni_vacc_zan', metapaths='MAM,MDM', nb_epochs=10000, hid_units=64, lr=0.005, l2_coef=0.0001, drop_prob=0.02, reg_coef=0.001, sup_coef=0.1, sc=3.0, margin=0.1, gpu_num=0, patience=40, nheads=1, activation='relu', isSemi=False, isBias=False, isAttn=False, batch_size=1, sparse=True, metapaths_list=['MAM', 'MDM'], gpu_num_=0, device=device(type='cpu'), nb_nodes=1215, ft_size=26, nb_classes=3, nb_graphs=2, adj=[<Compressed Sparse Row sparse matrix of dtype 'float64'
+	with 3329 stored elements and shape (1215, 1215)>, <Compressed Sparse Row sparse matrix of dtype 'float64'
+	with 16619 stored elements and shape (1215, 1215)>], readout_func=AvgReadout(), readout_act_func=Sigmoid())
+{'accuracy': {'metric': 0.48132780082987553, 'confidence': {'low': np.float64(0.4190871369294606), 'high': np.float64(0.5435684647302904)}}, 'f1_score': {'metric': 0.464256956264563, 'confidence': {'low': np.float64(0.43598066098476856), 'high': np.float64(0.5604501736449823)}}, 'singular_f1_scores': {'metric': array([0.5915493 , 0.32258065, 0.45517241]), 'confidence': [ConfidenceInterval(low=np.float64(0.15214216163583252), high=np.float64(0.36907626320744846)), ConfidenceInterval(low=np.float64(0.052500776638707676), high=np.float64(0.20773714891361952)), ConfidenceInterval(low=np.float64(0.4667093469910371), high=np.float64(0.7205546026300743))]}, 'matthews': {'metric': 0.21688670708249297, 'confidence': {'low': np.float64(0.12569908117491968), 'high': np.float64(0.3102025466740279)}}}
+[[63 13 12]
+ [33 20 21]
+ [29 17 33]]
